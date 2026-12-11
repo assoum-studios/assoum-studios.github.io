@@ -1,0 +1,67 @@
+{
+  "sources": "assets/games/kanso/icon.png|assets/games/kanso/screens/01.webp|assets/games/kanso/screens/02.webp|assets/games/kanso/screens/03.webp|assets/games/kanso/screens/04.webp|assets/games/kanso/screens/05.webp|assets/games/kanso/screens/06.webp|assets/games/kanso/screens/07.webp|assets/games/kanso/screens/08.webp|assets/games/kanso/feature.png",
+  "icon": {
+    "128": "assets/games/kanso/web/icon-128.webp",
+    "256": "assets/games/kanso/web/icon-256.webp",
+    "512": "assets/games/kanso/web/icon-512.webp"
+  },
+  "shots": [
+    {
+      "small": "assets/games/kanso/web/shot-01-480.webp",
+      "full": "assets/games/kanso/web/shot-01-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/kanso/web/shot-02-480.webp",
+      "full": "assets/games/kanso/web/shot-02-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/kanso/web/shot-03-480.webp",
+      "full": "assets/games/kanso/web/shot-03-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/kanso/web/shot-04-480.webp",
+      "full": "assets/games/kanso/web/shot-04-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/kanso/web/shot-05-480.webp",
+      "full": "assets/games/kanso/web/shot-05-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/kanso/web/shot-06-480.webp",
+      "full": "assets/games/kanso/web/shot-06-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/kanso/web/shot-07-480.webp",
+      "full": "assets/games/kanso/web/shot-07-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/kanso/web/shot-08-480.webp",
+      "full": "assets/games/kanso/web/shot-08-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    }
+  ],
+  "og": "assets/games/kanso/web/og.jpg"
+}

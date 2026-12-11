@@ -1,0 +1,11 @@
+{
+  "name": "assoum-studios-website",
+  "private": true,
+  "description": "Static website for Assoum Studios. Run `node build.js` to regenerate pages from data/games.json.",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.0"
+  }
+}

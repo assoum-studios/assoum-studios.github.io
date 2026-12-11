@@ -1,0 +1,67 @@
+{
+  "sources": "assets/games/the-missing-piece/icon.png|assets/games/the-missing-piece/screens/01.webp|assets/games/the-missing-piece/screens/02.webp|assets/games/the-missing-piece/screens/03.webp|assets/games/the-missing-piece/screens/04.webp|assets/games/the-missing-piece/screens/05.webp|assets/games/the-missing-piece/screens/06.webp|assets/games/the-missing-piece/screens/07.webp|assets/games/the-missing-piece/screens/08.webp|assets/games/the-missing-piece/feature.png",
+  "icon": {
+    "128": "assets/games/the-missing-piece/web/icon-128.webp",
+    "256": "assets/games/the-missing-piece/web/icon-256.webp",
+    "512": "assets/games/the-missing-piece/web/icon-512.webp"
+  },
+  "shots": [
+    {
+      "small": "assets/games/the-missing-piece/web/shot-01-480.webp",
+      "full": "assets/games/the-missing-piece/web/shot-01-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/the-missing-piece/web/shot-02-480.webp",
+      "full": "assets/games/the-missing-piece/web/shot-02-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/the-missing-piece/web/shot-03-480.webp",
+      "full": "assets/games/the-missing-piece/web/shot-03-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/the-missing-piece/web/shot-04-480.webp",
+      "full": "assets/games/the-missing-piece/web/shot-04-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/the-missing-piece/web/shot-05-480.webp",
+      "full": "assets/games/the-missing-piece/web/shot-05-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/the-missing-piece/web/shot-06-480.webp",
+      "full": "assets/games/the-missing-piece/web/shot-06-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/the-missing-piece/web/shot-07-480.webp",
+      "full": "assets/games/the-missing-piece/web/shot-07-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    },
+    {
+      "small": "assets/games/the-missing-piece/web/shot-08-480.webp",
+      "full": "assets/games/the-missing-piece/web/shot-08-full.webp",
+      "w": 1000,
+      "h": 2000,
+      "sh": 960
+    }
+  ],
+  "og": "assets/games/the-missing-piece/web/og.jpg"
+}

@@ -1,0 +1,146 @@
+{
+  "games": [
+    {
+      "slug": "footlife",
+      "name": "FootLife",
+      "genre": "Football life sim",
+      "status": "live",
+      "color": "#1f5fd0",
+      "short": "Live a footballer's whole life, from first kick to retirement. Every season, choice and transfer is yours.",
+      "description": "Start as a kid with a dream and a ball. Train, get scouted, sign your first contract and climb from academy football to the biggest clubs. Off the pitch, your choices shape your life too, right up to the day you hang up your boots.",
+      "features": [
+        { "icon": "calendar", "title": "From birth to retirement", "text": "Live every stage of a football career, one year at a time." },
+        { "icon": "transfer", "title": "Transfers and contracts", "text": "Negotiate, move clubs and chase the biggest deals." },
+        { "icon": "heart", "title": "Life off the pitch", "text": "Family, money and choices that change your story." },
+        { "icon": "trophy", "title": "Seasons and trophies", "text": "Track your stats, goals and silverware season by season." }
+      ],
+      "icon": "assets/games/footlife/icon.png",
+      "feature": "",
+      "screenshots": [
+        "assets/games/footlife/screens/01.webp",
+        "assets/games/footlife/screens/02.webp",
+        "assets/games/footlife/screens/03.webp",
+        "assets/games/footlife/screens/04.webp",
+        "assets/games/footlife/screens/05.webp",
+        "assets/games/footlife/screens/06.webp",
+        "assets/games/footlife/screens/07.webp",
+        "assets/games/footlife/screens/08.webp"
+      ],
+      "playUrl": "https://play.google.com/store/apps/details?id=com.assoumstudios.footlife",
+      "privacyUrl": "https://sites.google.com/view/footlifeprivacypolicy/home"
+    },
+    {
+      "slug": "the-missing-piece",
+      "name": "The Missing Piece",
+      "genre": "Party · impostor",
+      "status": "soon",
+      "color": "#4a2577",
+      "short": "One phone, one group, one impostor. Find who doesn't fit before they blend in.",
+      "description": "Everyone gets the same secret sentence, except one player. Pass the phone around, give your clues and work out who's bluffing before they work out the sentence. Quick rounds, loud tables and plenty of accusations.",
+      "features": [
+        { "icon": "phone", "title": "One phone, whole group", "text": "Pass and play, no extra devices needed." },
+        { "icon": "mask", "title": "Bluff or be caught", "text": "Give clues that prove you belong, without giving it away." },
+        { "icon": "timer", "title": "Quick rounds", "text": "Easy to learn, perfect for game nights." }
+      ],
+      "icon": "assets/games/the-missing-piece/icon.png",
+      "feature": "assets/games/the-missing-piece/feature.png",
+      "screenshots": [
+        "assets/games/the-missing-piece/screens/01.webp",
+        "assets/games/the-missing-piece/screens/02.webp",
+        "assets/games/the-missing-piece/screens/03.webp",
+        "assets/games/the-missing-piece/screens/04.webp",
+        "assets/games/the-missing-piece/screens/05.webp",
+        "assets/games/the-missing-piece/screens/06.webp",
+        "assets/games/the-missing-piece/screens/07.webp",
+        "assets/games/the-missing-piece/screens/08.webp"
+      ],
+      "playUrl": "",
+      "privacyUrl": "https://sites.google.com/view/impostor-the-missing-piece/home"
+    },
+    {
+      "slug": "groupoly",
+      "name": "Groupoly",
+      "genre": "Party mega-pack",
+      "status": "soon",
+      "color": "#6247dc",
+      "short": "A whole box of one-phone party games in a single app. Pass it around and play.",
+      "description": "Groupoly packs a whole party into one app: a collection of quick games built for groups sharing a single phone. Pick a game, pass the phone and keep the night going.",
+      "features": [
+        { "icon": "cards", "title": "Many games in one app", "text": "A full party pack, no extra downloads." },
+        { "icon": "phone", "title": "One phone for everyone", "text": "Built for passing around the room." },
+        { "icon": "people", "title": "Friends and family", "text": "Games for every kind of group." }
+      ],
+      "icon": "assets/games/groupoly/icon.png",
+      "feature": "assets/games/groupoly/feature.png",
+      "screenshots": [
+        "assets/games/groupoly/screens/01.webp",
+        "assets/games/groupoly/screens/02.webp",
+        "assets/games/groupoly/screens/03.webp",
+        "assets/games/groupoly/screens/04.webp",
+        "assets/games/groupoly/screens/05.webp",
+        "assets/games/groupoly/screens/06.webp",
+        "assets/games/groupoly/screens/07.webp",
+        "assets/games/groupoly/screens/08.webp"
+      ],
+      "playUrl": "",
+      "privacyUrl": "https://sites.google.com/view/groupoly-privacy-policy/home"
+    },
+    {
+      "slug": "wedding-hall-tycoon",
+      "name": "Wedding Hall Tycoon",
+      "genre": "Tycoon",
+      "status": "soon",
+      "color": "#ad4a73",
+      "short": "Take bookings, hire staff, send invoices and grow from one hall into a wedding empire.",
+      "description": "Run your own wedding hall: take reservations, plan each event, hire and manage staff and keep the invoices flowing. Reinvest your profits in upgrades and grow from one hall into an empire.",
+      "features": [
+        { "icon": "calendar", "title": "Bookings and events", "text": "Fill your calendar and plan every wedding." },
+        { "icon": "people", "title": "Staff and service", "text": "Hire, manage and keep your team happy." },
+        { "icon": "coin", "title": "Invoices and profit", "text": "Bill your clients and grow your business." },
+        { "icon": "hammer", "title": "Upgrade and expand", "text": "Improve your hall, then open more." }
+      ],
+      "icon": "assets/games/wedding-hall-tycoon/icon.png",
+      "feature": "assets/games/wedding-hall-tycoon/feature.webp",
+      "screenshots": [
+        "assets/games/wedding-hall-tycoon/screens/01.webp",
+        "assets/games/wedding-hall-tycoon/screens/02.webp",
+        "assets/games/wedding-hall-tycoon/screens/03.webp",
+        "assets/games/wedding-hall-tycoon/screens/04.png",
+        "assets/games/wedding-hall-tycoon/screens/05.webp",
+        "assets/games/wedding-hall-tycoon/screens/06.webp",
+        "assets/games/wedding-hall-tycoon/screens/07.png",
+        "assets/games/wedding-hall-tycoon/screens/08.png"
+      ],
+      "playUrl": "",
+      "privacyUrl": "/wedding-hall-tycoon/privacy.html"
+    },
+    {
+      "slug": "kanso",
+      "name": "Kanso",
+      "genre": "Daily puzzles",
+      "status": "soon",
+      "color": "#1f2733",
+      "short": "A calm, relaxing daily puzzle game. 20 daily puzzles to unwind with, and more coming soon.",
+      "description": "Kanso is a calm, relaxing puzzle game made for a quiet moment in your day. Start with 20 daily puzzles, with more on the way.",
+      "features": [
+        { "icon": "grid", "title": "20 daily puzzles", "text": "A fresh set of puzzles to work through." },
+        { "icon": "leaf", "title": "Calm and relaxing", "text": "Clean, peaceful design to help you unwind." },
+        { "icon": "sparkle", "title": "More coming soon", "text": "New puzzles are on the way." }
+      ],
+      "icon": "assets/games/kanso/icon.png",
+      "feature": "assets/games/kanso/feature.png",
+      "screenshots": [
+        "assets/games/kanso/screens/01.webp",
+        "assets/games/kanso/screens/02.webp",
+        "assets/games/kanso/screens/03.webp",
+        "assets/games/kanso/screens/04.webp",
+        "assets/games/kanso/screens/05.webp",
+        "assets/games/kanso/screens/06.webp",
+        "assets/games/kanso/screens/07.webp",
+        "assets/games/kanso/screens/08.webp"
+      ],
+      "playUrl": "",
+      "privacyUrl": "/kanso/privacy-policy.html"
+    }
+  ]
+}

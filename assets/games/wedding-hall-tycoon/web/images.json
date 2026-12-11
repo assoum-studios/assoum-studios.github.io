@@ -1,0 +1,67 @@
+{
+  "sources": "assets/games/wedding-hall-tycoon/icon.png|assets/games/wedding-hall-tycoon/screens/01.webp|assets/games/wedding-hall-tycoon/screens/02.webp|assets/games/wedding-hall-tycoon/screens/03.webp|assets/games/wedding-hall-tycoon/screens/04.png|assets/games/wedding-hall-tycoon/screens/05.webp|assets/games/wedding-hall-tycoon/screens/06.webp|assets/games/wedding-hall-tycoon/screens/07.png|assets/games/wedding-hall-tycoon/screens/08.png|assets/games/wedding-hall-tycoon/feature.webp",
+  "icon": {
+    "128": "assets/games/wedding-hall-tycoon/web/icon-128.webp",
+    "256": "assets/games/wedding-hall-tycoon/web/icon-256.webp",
+    "512": "assets/games/wedding-hall-tycoon/web/icon-512.webp"
+  },
+  "shots": [
+    {
+      "small": "assets/games/wedding-hall-tycoon/web/shot-01-480.webp",
+      "full": "assets/games/wedding-hall-tycoon/web/shot-01-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/wedding-hall-tycoon/web/shot-02-480.webp",
+      "full": "assets/games/wedding-hall-tycoon/web/shot-02-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/wedding-hall-tycoon/web/shot-03-480.webp",
+      "full": "assets/games/wedding-hall-tycoon/web/shot-03-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/wedding-hall-tycoon/web/shot-04-480.webp",
+      "full": "assets/games/wedding-hall-tycoon/web/shot-04-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/wedding-hall-tycoon/web/shot-05-480.webp",
+      "full": "assets/games/wedding-hall-tycoon/web/shot-05-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/wedding-hall-tycoon/web/shot-06-480.webp",
+      "full": "assets/games/wedding-hall-tycoon/web/shot-06-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/wedding-hall-tycoon/web/shot-07-480.webp",
+      "full": "assets/games/wedding-hall-tycoon/web/shot-07-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/wedding-hall-tycoon/web/shot-08-480.webp",
+      "full": "assets/games/wedding-hall-tycoon/web/shot-08-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    }
+  ],
+  "og": "assets/games/wedding-hall-tycoon/web/og.jpg"
+}

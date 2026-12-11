@@ -1,0 +1,67 @@
+{
+  "sources": "assets/games/footlife/icon.png|assets/games/footlife/screens/01.webp|assets/games/footlife/screens/02.webp|assets/games/footlife/screens/03.webp|assets/games/footlife/screens/04.webp|assets/games/footlife/screens/05.webp|assets/games/footlife/screens/06.webp|assets/games/footlife/screens/07.webp|assets/games/footlife/screens/08.webp|",
+  "icon": {
+    "128": "assets/games/footlife/web/icon-128.webp",
+    "256": "assets/games/footlife/web/icon-256.webp",
+    "512": "assets/games/footlife/web/icon-512.webp"
+  },
+  "shots": [
+    {
+      "small": "assets/games/footlife/web/shot-01-480.webp",
+      "full": "assets/games/footlife/web/shot-01-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/footlife/web/shot-02-480.webp",
+      "full": "assets/games/footlife/web/shot-02-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/footlife/web/shot-03-480.webp",
+      "full": "assets/games/footlife/web/shot-03-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/footlife/web/shot-04-480.webp",
+      "full": "assets/games/footlife/web/shot-04-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/footlife/web/shot-05-480.webp",
+      "full": "assets/games/footlife/web/shot-05-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/footlife/web/shot-06-480.webp",
+      "full": "assets/games/footlife/web/shot-06-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/footlife/web/shot-07-480.webp",
+      "full": "assets/games/footlife/web/shot-07-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/footlife/web/shot-08-480.webp",
+      "full": "assets/games/footlife/web/shot-08-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    }
+  ],
+  "og": "assets/games/footlife/web/og.jpg"
+}

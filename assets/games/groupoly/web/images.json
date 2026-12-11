@@ -1,0 +1,67 @@
+{
+  "sources": "assets/games/groupoly/icon.png|assets/games/groupoly/screens/01.webp|assets/games/groupoly/screens/02.webp|assets/games/groupoly/screens/03.webp|assets/games/groupoly/screens/04.webp|assets/games/groupoly/screens/05.webp|assets/games/groupoly/screens/06.webp|assets/games/groupoly/screens/07.webp|assets/games/groupoly/screens/08.webp|assets/games/groupoly/feature.png",
+  "icon": {
+    "128": "assets/games/groupoly/web/icon-128.webp",
+    "256": "assets/games/groupoly/web/icon-256.webp",
+    "512": "assets/games/groupoly/web/icon-512.webp"
+  },
+  "shots": [
+    {
+      "small": "assets/games/groupoly/web/shot-01-480.webp",
+      "full": "assets/games/groupoly/web/shot-01-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/groupoly/web/shot-02-480.webp",
+      "full": "assets/games/groupoly/web/shot-02-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/groupoly/web/shot-03-480.webp",
+      "full": "assets/games/groupoly/web/shot-03-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/groupoly/web/shot-04-480.webp",
+      "full": "assets/games/groupoly/web/shot-04-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/groupoly/web/shot-05-480.webp",
+      "full": "assets/games/groupoly/web/shot-05-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/groupoly/web/shot-06-480.webp",
+      "full": "assets/games/groupoly/web/shot-06-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/groupoly/web/shot-07-480.webp",
+      "full": "assets/games/groupoly/web/shot-07-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    },
+    {
+      "small": "assets/games/groupoly/web/shot-08-480.webp",
+      "full": "assets/games/groupoly/web/shot-08-full.webp",
+      "w": 1080,
+      "h": 1920,
+      "sh": 853
+    }
+  ],
+  "og": "assets/games/groupoly/web/og.jpg"
+}
