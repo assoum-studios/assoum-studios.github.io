@@ -61,7 +61,7 @@
       "slug": "groupoly",
       "name": "Groupoly",
       "genre": "Party mega-pack",
-      "status": "soon",
+      "status": "live",
       "color": "#6247dc",
       "short": "A whole box of one-phone party games in a single app. Pass it around and play.",
       "description": "Groupoly packs a whole party into one app: a collection of quick games built for groups sharing a single phone. Pick a game, pass the phone and keep the night going.",
@@ -82,7 +82,7 @@
         "assets/games/groupoly/screens/07.webp",
         "assets/games/groupoly/screens/08.webp"
       ],
-      "playUrl": "",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.assoumstudios.groupoly",
       "privacyUrl": "https://sites.google.com/view/groupoly-privacy-policy/home"
     },
     {
