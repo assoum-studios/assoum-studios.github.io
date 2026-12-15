@@ -33,7 +33,7 @@
       "slug": "the-missing-piece",
       "name": "The Missing Piece",
       "genre": "Party · impostor",
-      "status": "soon",
+      "status": "live",
       "color": "#4a2577",
       "short": "One phone, one group, one impostor. Find who doesn't fit before they blend in.",
       "description": "Everyone gets the same secret sentence, except one player. Pass the phone around, give your clues and work out who's bluffing before they work out the sentence. Quick rounds, loud tables and plenty of accusations.",
@@ -54,7 +54,7 @@
         "assets/games/the-missing-piece/screens/07.webp",
         "assets/games/the-missing-piece/screens/08.webp"
       ],
-      "playUrl": "",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.assoumstudios.impostor",
       "privacyUrl": "https://sites.google.com/view/impostor-the-missing-piece/home"
     },
     {
