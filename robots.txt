@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://assoum-studios.github.io/sitemap.xml
+Sitemap: https://assoumstudios.com/sitemap.xml
