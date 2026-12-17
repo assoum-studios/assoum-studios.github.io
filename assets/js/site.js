@@ -187,7 +187,7 @@ if (shots) {
 /* contact form: Web3Forms, sent with fetch (no redirect) */
 const cf = $('#cf');
 if (cf) {
-  const EMAIL = 'assoumstudios@gmail.com';
+  const EMAIL = 'info@assoumstudios.com';
   const rules = {
     name: v => v.trim() ? '' : 'Please tell us your name.',
     email: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) ? '' : 'Please enter a valid email address.',
@@ -245,8 +245,8 @@ if (cf) {
 const copy = $('#copy');
 if (copy) copy.addEventListener('click', async () => {
   const t = $('#toast');
-  try { await navigator.clipboard.writeText('assoumstudios@gmail.com'); t.textContent = 'Email copied!'; }
-  catch (e) { t.textContent = 'assoumstudios@gmail.com'; }
+  try { await navigator.clipboard.writeText('info@assoumstudios.com'); t.textContent = 'Email copied!'; }
+  catch (e) { t.textContent = 'info@assoumstudios.com'; }
   t.classList.add('show'); clearTimeout(t._h); t._h = setTimeout(() => t.classList.remove('show'), 2200);
 });
 
