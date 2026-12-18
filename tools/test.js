@@ -98,7 +98,7 @@ function curlStatus(url) {
     await pg.goto(BASE + '/', { waitUntil: 'networkidle' }); await pg.waitForTimeout(2800);
     await pg.click('#copy'); await pg.waitForTimeout(500);
     ok(await pg.$eval('#toast', t => t.classList.contains('show')), 'copy shows toast');
-    ok((await pg.evaluate(() => navigator.clipboard.readText())) === 'assoumstudios@gmail.com', 'copy puts email on clipboard');
+    ok((await pg.evaluate(() => navigator.clipboard.readText())) === 'info@assoumstudios.com', 'copy puts email on clipboard');
     await pg.evaluate(() => { document.documentElement.style.scrollBehavior = 'auto'; scrollTo(0, 0); }); await pg.waitForTimeout(300);
     await pg.waitForTimeout(2600); await pg.mouse.click(200, 700); await pg.waitForTimeout(200);
     ok(await pg.$('#fx') !== null, 'hero click creates confetti canvas');
@@ -211,11 +211,11 @@ function curlStatus(url) {
     ok(await pg.$eval('#send', b => b.disabled), 'button disabled while sending');
     await pg.waitForSelector('.done');
     ok((await pg.textContent('.done h3')) === 'Message sent!', 'success message');
-    ok(payload && payload.access_key === 'f3f3724a-c8e8-4ad6-83e0-f17bdefb09cb' && payload.email === 'test@example.com' && payload.topic === 'Partnership' && payload.subject.includes('Partnership'), 'payload contents');
+    ok(payload && payload.access_key === '66e92680-6b27-439b-aaa9-e719e214fff3' && payload.email === 'test@example.com' && payload.topic === 'Partnership' && payload.subject.includes('Partnership'), 'payload contents');
     await load(); mode = 'fail'; payload = null;
     await pg.fill('#f-name', 'Test Person'); await pg.fill('#f-email', 'test@example.com'); await pg.fill('#f-msg', 'Hello there, this is a test.');
     await pg.click('#send'); await pg.waitForSelector('.ferr');
-    ok((await pg.textContent('.ferr')).includes('assoumstudios@gmail.com'), 'error message offers the email address');
+    ok((await pg.textContent('.ferr')).includes('info@assoumstudios.com'), 'error message offers the email address');
     ok(!(await pg.$eval('#send', b => b.disabled)), 'button re-enabled after error');
     await load(); payload = null; mode = 'ok';
     await pg.fill('#f-name', 'Bot'); await pg.fill('#f-email', 'bot@example.com'); await pg.fill('#f-msg', 'Buy cheap stuff now please');
@@ -244,7 +244,7 @@ function curlStatus(url) {
   console.log('6. Links (' + links.size + ')');
   for (const [href, from] of links) {
     const u = new URL(href);
-    if (u.protocol === 'mailto:') { ok(u.pathname === 'assoumstudios@gmail.com', 'mailto ' + href); continue; }
+    if (u.protocol === 'mailto:') { ok(u.pathname === 'info@assoumstudios.com', 'mailto ' + href); continue; }
     let target = href.split('#')[0];
     if (!LIVE && target.startsWith(BASE + '/wedding-hall-tycoon/')) target = target.replace(BASE, 'https://assoum-studios.github.io'); // lives in another repo
     const st = curlStatus(target);

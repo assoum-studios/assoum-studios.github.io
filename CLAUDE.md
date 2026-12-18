@@ -1,6 +1,6 @@
 # Assoum Studios website: rules for Claude
 
-This repo is the official Assoum Studios site, served by GitHub Pages from `main` (root) at https://assoum-studios.github.io.
+This repo is the official Assoum Studios site, served by GitHub Pages from `main` (root) at https://assoumstudios.com (custom domain, `CNAME`).
 Plain static HTML/CSS/JS. No framework, no analytics, no cookies, no trackers.
 
 ## Always
@@ -38,4 +38,4 @@ Colours (indigo `#17163a` night, purple `--p`, green `--g`, the game colours), t
 
 ## Contact form
 
-Web3Forms. The access key in `build.js` is public by design. The honeypot field is `botcheck`. Messages go to assoumstudios@gmail.com.
+Web3Forms. The access key in `build.js` is public by design. The honeypot field is `botcheck`. Messages go to info@assoumstudios.com.

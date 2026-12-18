@@ -14,17 +14,17 @@
 
 // The ONE place the site address lives. To move to your own domain:
 // change this, run `node build.js`, add a CNAME file, set up DNS.
-const SITE_URL = "https://assoum-studios.github.io";
+const SITE_URL = "https://assoumstudios.com";
 
 const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
 const ROOT = __dirname;
-const STUDIO_EMAIL = 'assoumstudios@gmail.com';
+const STUDIO_EMAIL = 'info@assoumstudios.com';
 const PLAY_DEV_URL = 'https://play.google.com/store/apps/dev?id=8708767063075841590';
 const GITHUB_URL = 'https://github.com/assoum-studios';
-const WEB3FORMS_KEY = 'f3f3724a-c8e8-4ad6-83e0-f17bdefb09cb'; // public by design (Web3Forms)
+const WEB3FORMS_KEY = '66e92680-6b27-439b-aaa9-e719e214fff3'; // public by design (Web3Forms)
 
 const data = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/games.json'), 'utf8'));
 const GAMES = data.games;
@@ -164,6 +164,8 @@ ${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" hr
 ${preload}<link rel="stylesheet" href="${base}assets/css/site.css?v=${V.css}">
 <link rel="icon" href="${base}favicon.ico" sizes="48x48">
 <link rel="icon" href="${base}favicon-32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="${base}favicon-48.png" type="image/png" sizes="48x48">
+<link rel="icon" href="${base}favicon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="${base}apple-touch-icon.png">
 <link rel="manifest" href="${base}site.webmanifest">
 <meta property="og:type" content="${type}">
