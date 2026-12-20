@@ -227,7 +227,7 @@ function homePage() {
     '@graph': [
       { '@type': 'Organization', '@id': abs('#org'), name: 'Assoum Studios', url: abs('/'), logo: abs('assets/brand/icon-512.png'), email: STUDIO_EMAIL,
         address: { '@type': 'PostalAddress', addressCountry: 'LB' }, sameAs: [PLAY_DEV_URL, GITHUB_URL] },
-      { '@type': 'WebSite', '@id': abs('#website'), name: 'Assoum Studios', alternateName: ['Assoum', 'assoumstudios.com'], url: abs('/'), publisher: { '@id': abs('#org') } }
+      { '@type': 'WebSite', '@id': abs('#website'), name: 'Assoum Studios', alternateName: ['Assoum'], url: abs('/'), publisher: { '@id': abs('#org') } }
     ]
   };
   const names = GAMES.map(g => `<span>${esc(g.name)}</span>`).join('');
