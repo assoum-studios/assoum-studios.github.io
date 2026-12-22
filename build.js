@@ -280,9 +280,7 @@ ${PROMISES.map(([h, p, s], i) => `      <div class="pc reveal" style="transition
     <div class="certs reveal" aria-label="Certifications">
       <span class="ct">Certified</span>
       <a class="cert" href="https://skillshop.credential.net/d732c1ff-04c6-4750-a4a0-7d1c8857954b" target="_blank" rel="noopener"><img src="assets/brand/certs/google-ads-apps.webp" width="56" height="56" alt="" loading="lazy"><span><b>Google Ads Apps</b><small>Google Skillshop · 2026</small></span></a>
-      <!-- TODO: add when the credential link arrives:
-      <a class="cert" href="CREDENTIAL_URL" target="_blank" rel="noopener"><img src="assets/brand/certs/google-play-store-listing.webp" width="56" height="56" alt="" loading="lazy"><span><b>Google Play Store Listing</b><small>Google Play Academy · 2026</small></span></a>
-      -->
+      <a class="cert" href="https://www.credential.net/c9319b34-41e3-4c70-913a-d1d122e7435e" target="_blank" rel="noopener"><img src="assets/brand/certs/google-play-store-listing.webp" width="56" height="56" alt="" loading="lazy"><span><b>Google Play Store Listing</b><small>Google Play Academy · 2026</small></span></a>
     </div>
   </div>
 </section>
