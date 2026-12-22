@@ -136,6 +136,14 @@ a{color:inherit}
 .pc p{margin:0;color:#c3c1ec;font-size:15px}
 @media(max-width:960px){.prom{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:520px){.prom{grid-template-columns:1fr}}
+.certs{position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin-top:36px;padding-top:28px;border-top:1px solid rgba(255,255,255,.16)}
+.certs .ct{font:700 12px Unbounded,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#e4e3ff}
+.cert{display:flex;align-items:center;gap:12px;padding:6px 18px 6px 6px;border-radius:999px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;min-height:44px;transition:background .2s,transform .2s}
+.cert:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.cert img{width:56px;height:56px;border-radius:50%;flex:none;background:#fff}
+.cert b{display:block;font-weight:600;font-size:15px;line-height:1.25}
+.cert small{display:block;color:#e4e3ff;font-size:13px}
+@media(prefers-reduced-motion:reduce){.cert:hover{transform:none}}
 
 /* how a game is born */
 .how{background:var(--soft)}

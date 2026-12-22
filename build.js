@@ -277,6 +277,13 @@ ${GAMES.map(g => card(g, base, 'games/')).join('\n')}
     <div class="prom">
 ${PROMISES.map(([h, p, s], i) => `      <div class="pc reveal" style="transition-delay:${(i * .08).toFixed(2)}s"><svg viewBox="0 0 76 76" aria-hidden="true">${s}</svg><h3>${h}</h3><p>${p}</p></div>`).join('\n')}
     </div>
+    <div class="certs reveal" aria-label="Certifications">
+      <span class="ct">Certified</span>
+      <a class="cert" href="https://skillshop.credential.net/d732c1ff-04c6-4750-a4a0-7d1c8857954b" target="_blank" rel="noopener"><img src="assets/brand/certs/google-ads-apps.webp" width="56" height="56" alt="" loading="lazy"><span><b>Google Ads Apps</b><small>Google Skillshop · 2026</small></span></a>
+      <!-- TODO: add when the credential link arrives:
+      <a class="cert" href="CREDENTIAL_URL" target="_blank" rel="noopener"><img src="assets/brand/certs/google-play-store-listing.webp" width="56" height="56" alt="" loading="lazy"><span><b>Google Play Store Listing</b><small>Google Play Academy · 2026</small></span></a>
+      -->
+    </div>
   </div>
 </section>
 
